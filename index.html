@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,44 +15,80 @@
   a { color:#d4af37; }
   .card { background:#101f38; border:1px solid #1e3a5f; border-radius:12px; padding:20px 24px; margin-top:16px; }
   .dl-btn { display:inline-block; background:linear-gradient(180deg,#EFD476,#DFB747 55%,#BD9F47); color:#0a1628 !important; font-weight:bold; font-size:18px; padding:12px 32px; border-radius:10px; text-decoration:none; }
+  .lang-switch { display:flex; gap:8px; margin-bottom:24px; }
+  .lang-btn { background:transparent; border:1px solid #DFB747; color:#DFB747; font-size:14px; padding:6px 18px; border-radius:20px; cursor:pointer; font-family:inherit; }
+  .lang-btn.active { background:linear-gradient(180deg,#EFD476,#DFB747 55%,#BD9F47); color:#0a1628; font-weight:bold; }
   footer { margin-top:48px; color:#7d90a8; font-size: 13px; }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <div class="lang-switch">
+    <button type="button" class="lang-btn" data-lang-btn="ar" onclick="setLang('ar')">العربية</button>
+    <button type="button" class="lang-btn" data-lang-btn="en" onclick="setLang('en')">English</button>
+  </div>
+
   <h1>JOJA IPTV</h1>
-  <div class="tag">A personal IPTV player for Android phones and TV boxes.</div>
+  <div class="tag" data-ar="مشغّل IPTV شخصي لهواتف أندرويد وأجهزة التلفزيون." data-en="A personal IPTV player for Android phones and TV boxes.">مشغّل IPTV شخصي لهواتف أندرويد وأجهزة التلفزيون.</div>
 
   <div class="card">
-    <h2>About the app</h2>
-    <p>JOJA IPTV is a media player that lets you watch live TV, movies and series from your own Xtream Codes subscription. You sign in once with the server details provided by your own IPTV provider, and the app organizes your channels, movies and series with rich guide data, favorites and watch history.</p>
-    <p>The app optionally connects to your own Google Drive account to back up and sync <em>your own app data</em> (your server settings, favorites and watch history) between your devices, and to receive app updates. This connection uses only the app's private Drive folder (appDataFolder) — the app cannot see or access any other files in your Drive.</p>
+    <h2 data-ar="عن التطبيق" data-en="About the app">عن التطبيق</h2>
+    <p data-ar="JOJA IPTV مشغّل وسائط يتيح لك مشاهدة القنوات المباشرة والأفلام والمسلسلات من اشتراك Xtream Codes الخاص بك. تسجّل الدخول مرة واحدة ببيانات السيرفر التي يوفرها لك موفر خدمة IPTV الخاص بك، فينظّم التطبيق قنواتك وأفلامك ومسلسلاتك مع بيانات دليل غنية والمفضلة وسجل المشاهدة." data-en="JOJA IPTV is a media player that lets you watch live TV, movies and series from your own Xtream Codes subscription. You sign in once with the server details provided by your own IPTV provider, and the app organizes your channels, movies and series with rich guide data, favorites and watch history.">JOJA IPTV مشغّل وسائط يتيح لك مشاهدة القنوات المباشرة والأفلام والمسلسلات من اشتراك Xtream Codes الخاص بك. تسجّل الدخول مرة واحدة ببيانات السيرفر التي يوفرها لك موفر خدمة IPTV الخاص بك، فينظّم التطبيق قنواتك وأفلامك ومسلسلاتك مع بيانات دليل غنية والمفضلة وسجل المشاهدة.</p>
+    <p data-ar-html="يتصل التطبيق اختياريًا بحساب Google Drive الخاص بك لنسخ &lt;em&gt;بيانات التطبيق الخاصة بك&lt;/em&gt; احتياطيًا ومزامنتها (إعدادات السيرفر والمفضلة وسجل المشاهدة) بين أجهزتك، ولتلقي تحديثات التطبيق. يستخدم هذا الاتصال مجلد Drive الخاص بالتطبيق فقط (appDataFolder) — لا يستطيع التطبيق رؤية أو الوصول إلى أي ملفات أخرى في Drive الخاص بك." data-en-html="The app optionally connects to your own Google Drive account to back up and sync &lt;em&gt;your own app data&lt;/em&gt; (your server settings, favorites and watch history) between your devices, and to receive app updates. This connection uses only the app's private Drive folder (appDataFolder) — the app cannot see or access any other files in your Drive.">يتصل التطبيق اختياريًا بحساب Google Drive الخاص بك لنسخ <em>بيانات التطبيق الخاصة بك</em> احتياطيًا ومزامنتها (إعدادات السيرفر والمفضلة وسجل المشاهدة) بين أجهزتك، ولتلقي تحديثات التطبيق. يستخدم هذا الاتصال مجلد Drive الخاص بالتطبيق فقط (appDataFolder) — لا يستطيع التطبيق رؤية أو الوصول إلى أي ملفات أخرى في Drive الخاص بك.</p>
   </div>
 
   <div class="card">
-    <h2>Features</h2>
+    <h2 data-ar="المميزات" data-en="Features">المميزات</h2>
     <ul>
-      <li>Live TV with categories and program guide</li>
-      <li>Movies and series with rich metadata and posters</li>
-      <li>Favorites, watch history and resume playback</li>
-      <li>Optional Google Drive backup &amp; sync of your own app data</li>
-      <li>Arabic and English interface</li>
+      <li data-ar="قنوات مباشرة مع تصنيفات ودليل برامج" data-en="Live TV with categories and program guide">قنوات مباشرة مع تصنيفات ودليل برامج</li>
+      <li data-ar="أفلام ومسلسلات ببيانات غنية وملصقات" data-en="Movies and series with rich metadata and posters">أفلام ومسلسلات ببيانات غنية وملصقات</li>
+      <li data-ar="المفضلة وسجل المشاهدة واستئناف التشغيل" data-en="Favorites, watch history and resume playback">المفضلة وسجل المشاهدة واستئناف التشغيل</li>
+      <li data-ar="نسخ احتياطي ومزامنة اختيارية عبر Google Drive لبياناتك" data-en="Optional Google Drive backup &amp; sync of your own app data">نسخ احتياطي ومزامنة اختيارية عبر Google Drive لبياناتك</li>
+      <li data-ar="واجهة بالعربية والإنجليزية" data-en="Arabic and English interface">واجهة بالعربية والإنجليزية</li>
     </ul>
   </div>
 
   <div class="card" style="text-align:center">
-    <h2>Download the apps</h2>
-    <p>Get the JOJA customer apps for Android — JOJA IPTV and JOJA Cash, with a free 7-day trial.</p>
-    <p><a class="dl-btn" href="apps.html">حمّل التطبيقات</a></p>
+    <h2 data-ar="حمّل التطبيقات" data-en="Download the apps">حمّل التطبيقات</h2>
+    <p data-ar="احصل على تطبيقات JOJA لأندرويد — JOJA IPTV وJOJA كاش، مع تجربة مجانية 7 أيام." data-en="Get the JOJA apps for Android — JOJA IPTV and JOJA Cash, with a free 7-day trial.">احصل على تطبيقات JOJA لأندرويد — JOJA IPTV وJOJA كاش، مع تجربة مجانية 7 أيام.</p>
+    <p><a class="dl-btn" href="apps.html" data-ar="حمّل التطبيقات" data-en="Download the apps">حمّل التطبيقات</a></p>
   </div>
 
   <div class="card">
-    <h2>Support</h2>
-    <p>For help with the app, contact us at <a href="mailto:mooodaa44@gmail.com">mooodaa44@gmail.com</a>.</p>
-    <p>Privacy policy: <a href="privacy.html">privacy.html</a></p>
+    <h2 data-ar="الدعم" data-en="Support">الدعم</h2>
+    <p><span data-ar="للمساعدة في استخدام التطبيق، راسلنا على" data-en="For help with the app, contact us at">للمساعدة في استخدام التطبيق، راسلنا على</span> <a href="mailto:mooodaa44@gmail.com">mooodaa44@gmail.com</a>.</p>
+    <p><span data-ar="سياسة الخصوصية:" data-en="Privacy policy:">سياسة الخصوصية:</span> <a href="privacy.html">privacy.html</a></p>
   </div>
 
-  <footer>JOJA IPTV — developed by Mohamed Anwar.</footer>
+  <footer data-ar="JOJA IPTV — من تطوير محمد أنور." data-en="JOJA IPTV — developed by Mohamed Anwar.">JOJA IPTV — من تطوير محمد أنور.</footer>
 </div>
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-ar]').forEach(function (el) {
+      el.textContent = el.getAttribute('data-' + l);
+    });
+    document.querySelectorAll('[data-ar-html]').forEach(function (el) {
+      el.innerHTML = el.getAttribute('data-' + l + '-html');
+    });
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-lang-btn') === l);
+    });
+    try { localStorage.setItem('joja-lang', l); } catch (e) {}
+    if (window.history && history.replaceState) {
+      history.replaceState(null, '', (l === 'en' ? '#en' : '#ar'));
+    }
+  }
+  (function () {
+    var l = 'ar';
+    if (location.hash === '#en') { l = 'en'; }
+    else if (location.hash === '#ar') { l = 'ar'; }
+    else {
+      try { l = localStorage.getItem('joja-lang') || 'ar'; } catch (e) {}
+    }
+    setLang(l);
+  })();
+</script>
 </body>
 </html>
