@@ -1,7 +1,1 @@
-{
-  "apkUrl": "https://mooodaaaaa.github.io/downloads/joja-tube.apk",
-  "notes": "إصلاح صوت قفل الشاشة وتحسينات",
-  "sha256": "244764f2b3bfb85e3d865fdda84831c1c5cc3db8b76cd7ca6f36163b7f5d3b98",
-  "versionCode": 61,
-  "versionName": "1.1.59"
-}
+{"apkUrl":"https://mooodaaaaa.github.io/downloads/joja-tube.apk","notes":"فك الكتم وفرض الصوت في الخلفية وتوحيد مقاسات ومحاذاة الزراير","sha256":"3d10d148de9d9827144cd53c9d4d89b7b60a01eaa0ef343da5bf65f0e3092634","versionCode":63,"versionName":"1.1.61"}
