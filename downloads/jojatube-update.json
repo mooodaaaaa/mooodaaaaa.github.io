@@ -1,1 +1,7 @@
-{"versionCode": 59, "versionName": "1.1.57", "apkUrl": "https://mooodaaaaa.github.io/downloads/joja-tube.apk", "sha256": "42c4b1fe25a04562551195a87827c6f85319c376d30bb7eb079a4567b721054c", "notes": "صوت يوتيوب في الخلفية بنافذة عائمة وتحسينات"}
+{
+  "apkUrl": "https://mooodaaaaa.github.io/downloads/joja-tube.apk",
+  "notes": "إصلاح صوت قفل الشاشة وتحسينات",
+  "sha256": "244764f2b3bfb85e3d865fdda84831c1c5cc3db8b76cd7ca6f36163b7f5d3b98",
+  "versionCode": 61,
+  "versionName": "1.1.59"
+}
